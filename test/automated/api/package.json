@@ -21,8 +21,8 @@
 	"devDependencies": {
 		"jest": "^29.7.0",
 		"jest-jasmine2": "^29.7.0",
-		"js-yaml": "^4.3.0",
-		"ws": "^7.5.9"
+		"js-yaml": "^4.3.3",
+		"ws": "^7.5.14"
 	},
 	"jest": {
 		"verbose": false,
